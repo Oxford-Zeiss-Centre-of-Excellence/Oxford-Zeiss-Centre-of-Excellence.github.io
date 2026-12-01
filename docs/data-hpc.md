@@ -20,6 +20,8 @@ Our HPC service is backed by two clusters:
     University of Oxford Biomedical Research Computing: CPU and GPU nodes (A100, GH200) with Slurm,
     close to institutional storage. Our default for batch analysis.
 
+    [:material-open-in-new: BMRC website](https://www.medsci.ox.ac.uk/for-staff/resources/bmrc){ target=_blank rel=noopener }
+
 -   ![Bristol Centre for Supercomputing (BriCS), home of Isambard-AI](assets/img/infra/brics-logo.png){ .bia-card-img loading=lazy }
 
     :material-chip: **Isambard-AI**
@@ -28,6 +30,8 @@ Our HPC service is backed by two clusters:
 
     UK national AI supercomputer built on NVIDIA GH200, for the largest GPU workloads such as
     model training and large-scale inference.
+
+    [:material-open-in-new: Isambard-AI website](https://www.bristol.ac.uk/supercomputing/isambard-ai/){ target=_blank rel=noopener }
 
 </div>
 
@@ -41,7 +45,7 @@ Our HPC service is backed by two clusters:
 | Analysis workstations | Heavy GUI work (ZEN, arivis, Imaris), GPU deep learning, overnight runs |
 | On-premise and edge servers | Shared GPU services, smart-microscopy processing near the instrument |
 | [BMRC](https://www.medsci.ox.ac.uk/for-staff/resources/bmrc) cluster | Large batch jobs on CPU and GPU nodes (A100, GH200) with Slurm |
-| [Isambard-AI](https://www.isambard.ac.uk/) | Very large GPU workloads on NVIDIA GH200 |
+| [Isambard-AI](https://www.bristol.ac.uk/supercomputing/isambard-ai/) | Very large GPU workloads on NVIDIA GH200 |
 
 We help you choose the tier, package the workflow (containers, pixi environments) and run it.
 For cluster how-tos, see the Kennedy Institute's
