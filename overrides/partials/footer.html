@@ -1,0 +1,31 @@
+{#- BPI-style footer: address, partner and GitHub links, centred logo row. Replaces Material's footer. -#}
+<footer class="md-footer bia-footer">
+  <div class="md-grid bia-footer__inner">
+    <div>
+      <h4>Oxford-ZEISS Centre of Excellence</h4>
+      <address>Kennedy Institute of Rheumatology<br>University of Oxford<br>Roosevelt Drive, Oxford OX3 7FY</address>
+    </div>
+    <div>
+      <h4>Partner lab</h4>
+      <ul>
+        <li><a href="https://bpi-oxford.com/" rel="noopener">Biophysical Immunology Lab</a></li>
+        <li><a href="https://bpi-oxford.com/oxford-zeiss-coe" rel="noopener">Oxford-ZEISS Centre of Excellence</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Code</h4>
+      <ul class="bia-footer__gh">
+        <li><a href="https://github.com/Oxford-Zeiss-Centre-of-Excellence" rel="noopener"><span class="bia-gh-icon">{% include ".icons/fontawesome/brands/github.svg" %}</span>Oxford-ZEISS CoE on GitHub</a></li>
+        <li><a href="https://github.com/bpi-oxford" rel="noopener"><span class="bia-gh-icon">{% include ".icons/fontawesome/brands/github.svg" %}</span>BPI Lab on GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="md-grid bia-logos">
+    <a href="https://www.ox.ac.uk" title="University of Oxford" rel="noopener"><img src="{{ 'assets/logos/oxford.png' | url }}" alt="University of Oxford" class="no-zoom"></a>
+    <a href="https://www.kennedy.ox.ac.uk" title="Kennedy Institute of Rheumatology" rel="noopener"><img src="{{ 'assets/logos/kennedy-logo.png' | url }}" alt="Kennedy Institute of Rheumatology" class="no-zoom"></a>
+    <a href="https://www.idrm.ox.ac.uk" title="Institute of Developmental and Regenerative Medicine" rel="noopener"><img src="{{ 'assets/logos/idrm.jpg' | url }}" alt="Institute of Developmental and Regenerative Medicine" class="no-zoom"></a>
+    <a href="https://www.chg.ox.ac.uk" title="Centre for Human Genetics" rel="noopener"><img src="{{ 'assets/logos/centre-for-human-genetics.png' | url }}" alt="Centre for Human Genetics" class="no-zoom"></a>
+    <a href="https://github.com/Oxford-Zeiss-Centre-of-Excellence" title="Oxford-ZEISS Centre of Excellence" rel="noopener"><img src="{{ 'assets/logos/oxford-zeiss-coe.png' | url }}" alt="Oxford-ZEISS Centre of Excellence" class="no-zoom"></a>
+  </div>
+  <div class="md-grid bia-footer__legal">{{ config.copyright }}</div>
+</footer>

@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+# Runs the same checks as CI on staged content. Enable once per clone:
+#   pixi run install-hooks
+# Specific sensitive terms are read from the gitignored .denylist.local.
+set -e
+pixi run --quiet validate
+pixi run --quiet gate

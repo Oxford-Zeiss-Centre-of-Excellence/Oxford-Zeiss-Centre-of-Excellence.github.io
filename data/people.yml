@@ -1,0 +1,26 @@
+# People. Validated by scripts/validate_data.py.
+# public: true requires consent: true (the person agreed to be listed with this wording).
+# Wording follows https://bpi-oxford.com/people; confirm each entry before setting consent.
+- name: Prof Marco Fritzsche
+  role: Scientific Director, Oxford-ZEISS Centre of Excellence; Principal Investigator, BPI Lab
+  team: management
+  profile: https://bpi-oxford.com/people
+  consent: false
+  public: false
+- name: Dr Kseniya Korobchevskaya
+  role: Advanced Microscopy Manager, Oxford-ZEISS Centre of Excellence
+  team: management
+  focus: Lattice lightsheet and advanced light microscopy
+  consent: false
+  public: false
+- name: Dr Helena Coker
+  role: Advanced Microscopy Manager
+  team: management
+  consent: false
+  public: false
+- name: Dr Jacky Ka Long Ko
+  role: Advanced Bioimage Analyst, Oxford-ZEISS Centre of Excellence
+  team: core
+  focus: Analysis pipelines, data infrastructure and HPC for big-data imaging
+  consent: true
+  public: true

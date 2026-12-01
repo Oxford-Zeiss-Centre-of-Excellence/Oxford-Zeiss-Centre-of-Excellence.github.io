@@ -1,0 +1,72 @@
+{#- Home page only: BPI-style hero + card sections. All content lives here;
+    docs/index.md just selects this template. Hero video: extra.hero_video
+    (path without extension; .webm and .mp4 are made by scripts/make_hero_video.py),
+    extra.hero_poster and extra.hero_credit in mkdocs.yml. Public footage only. -#}
+{% extends "main.html" %}
+{% block tabs %}
+  {{ super() }}
+  <section class="bia-hero">
+    {% if config.extra.hero_video %}
+      <video class="bia-hero__media" autoplay loop muted playsinline
+             poster="{{ config.extra.hero_poster | url }}" aria-hidden="true">
+        <source src="{{ (config.extra.hero_video ~ '.webm') | url }}" type="video/webm">
+        <source src="{{ (config.extra.hero_video ~ '.mp4') | url }}" type="video/mp4">
+      </video>
+      <div class="bia-hero__shade" aria-hidden="true"></div>
+    {% endif %}
+    <div class="md-grid bia-hero__inner">
+      <h1>From Image to Knowledge</h1>
+      <p>We help researchers turn microscopy data into quantitative, reproducible results. Bring us your
+         biological question: we plan the analysis with you, build and validate the pipeline, run it at
+         the scale your data needs, and hand over the results, the code and the know-how.</p>
+      <a class="bia-btn" href="{{ 'contact/' | url }}">Request analysis support</a>
+      <a class="bia-btn bia-btn--ghost" href="https://ppms.eu/kennedy-ox/login/?pf=2" rel="noopener">Book on PPMS</a>
+    </div>
+    {% if config.extra.hero_credit %}<div class="bia-hero__credit">{{ config.extra.hero_credit | join("<br>") }}</div>{% endif %}
+  </section>
+{% endblock %}
+
+{% block content %}
+<div class="bia-home">
+  <section class="bia-section">
+    <h2>Facility Image Analysis Service</h2>
+    <p class="bia-lead">One team for your images. As part of the imaging facility, we provide the expertise,
+      the software, the data infrastructure and the compute, so you can focus on the biology.</p>
+    <div class="bia-grid bia-grid--media">
+      <div class="bia-card bia-card--media">
+        <img class="bia-card__img bia-card__img--contain no-zoom" src="{{ 'assets/img/ome-zarr-chunking.svg' | url }}" alt="OME-Zarr chunked multiscale image layout" loading="lazy">
+        <div class="bia-card__body"><div class="bia-card__kicker">Data management</div><h3>FAIR from the microscope</h3>
+        <p>Conversion to open, chunked OME-Zarr, organised storage and versioned datasets, so analyses stay
+           reproducible years later.</p>
+        <p class="bia-card__credit">Chunked multiscale OME-Zarr (NGFF) layout, the format we convert vendor files to</p></div></div>
+      <div class="bia-card bia-card--media">
+        <video class="bia-card__img bia-card__img--contain-dark" autoplay loop muted playsinline poster="{{ 'assets/video/tribolium-trif.jpg' | url }}" aria-label="Thousands of nuclei detected and tracked across processing tiles in a developing embryo">
+          <source src="{{ 'assets/video/tribolium-trif.webm' | url }}" type="video/webm">
+          <source src="{{ 'assets/video/tribolium-trif.mp4' | url }}" type="video/mp4">
+        </video>
+        <div class="bia-card__body"><div class="bia-card__kicker">Compute resources</div><h3>Any data size, any compute</h3>
+        <p>Terabyte-scale 3D time-lapses with thousands of cells per frame, processed on GPU workstations, shared
+           analysis servers and our HPC service on BMRC and Isambard-AI. We package and run the jobs; you get the results.</p>
+        <p class="bia-card__credit">Tiled detection and FlowTrack tracking. Data: Cell Tracking Challenge (Fluo-N3DL-TRIF, MPI-CBG)</p></div></div>
+      <div class="bia-card bia-card--media">
+        <img class="bia-card__img bia-card__img--contain" src="{{ 'assets/img/histology-pipeline.jpg' | url }}" alt="Whole-slide histology pipeline with pyHisto: slide, OME-Zarr pyramid, calibration, QC sheet, stain separation, collagen result" loading="lazy">
+        <div class="bia-card__body"><div class="bia-card__kicker">Analysis pipelines</div><h3>Built around your question</h3>
+        <p>Segmentation, tracking, classification and quantification, designed with you, validated on your data
+           and documented so it can be re-run and published.</p>
+        <p class="bia-card__credit">Whole-slide stain calibration and collagen quantification with pyHisto. Data: ZEISS Axioscan 7</p></div></div>
+    </div>
+  </section>
+
+
+  <section class="bia-section">
+    <h2>Explore</h2>
+    <div class="bia-grid">
+      <a class="bia-card" href="{{ 'research/' | url }}"><div class="bia-card__kicker">About</div><h3>Research interests</h3><p>Big-data imaging, cell tracking, smart microscopy and AI-native analysis.</p></a>
+      <a class="bia-card" href="{{ 'software/' | url }}"><div class="bia-card__kicker">Software</div><h3>Open-source tools</h3><p>Our featured packages for histology, FLIM, super-resolution, tracking and data.</p></a>
+      <a class="bia-card" href="{{ 'data-hpc/' | url }}"><div class="bia-card__kicker">Infrastructure</div><h3>Data and HPC</h3><p>Storage, OME-Zarr, workstations and our HPC service.</p></a>
+      <a class="bia-card" href="{{ 'showcase/' | url }}"><div class="bia-card__kicker">Showcase</div><h3>Case studies</h3><p>Published work our analysis supported.</p></a>
+    </div>
+    <p class="bia-center"><a class="bia-btn" href="{{ 'services/' | url }}">See all services</a></p>
+  </section>
+</div>
+{% endblock %}

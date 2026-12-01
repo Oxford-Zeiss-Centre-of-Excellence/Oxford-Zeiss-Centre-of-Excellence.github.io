@@ -1,0 +1,208 @@
+# Software catalogue: one entry per tool. Validated by scripts/validate_data.py.
+# Only list repositories that are already PUBLIC. In-development entries are
+# name + one line only (no repo/docs links) until released or published.
+# status: released | beta | in-development
+# public: true = FEATURED on the site. Keep the list short (flagship tools only);
+# public: false = cleared but not featured (everything is still discoverable on GitHub).
+
+# ---- Data and workflow infrastructure ----
+- name: Wavu
+  summary: Run Python scripts in their own isolated pixi environments from Fiji, napari and VS Code.
+  category: tool
+  modality: [general]
+  status: beta
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/Wavu
+  docs: https://oxford-zeiss-centre-of-excellence.github.io/Wavu/
+  licence: GPL-3.0
+  public: true
+- name: Wavu Script Template
+  summary: Starter repository for a Wavu script; open in VS Code, edit, run from Fiji.
+  category: template
+  modality: [general]
+  status: beta
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/Wavu-Script-Template
+  public: false
+- name: tanoa-sld
+  summary: SlideBook (.sld) reader backend for conversion to OME-Zarr.
+  category: library
+  modality: [data]
+  status: released
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/tanoa-sld
+  licence: GPL-2.0
+  public: false
+- name: Bioimage Analysis Manager
+  summary: Agentic helper for tracking bioimage analysis projects and their artefacts.
+  category: tool
+  modality: [general]
+  status: beta
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/Bioimage-Analysis-Manager
+  public: false
+
+# ---- Histology / whole-slide imaging ----
+- name: pyHisto
+  summary: Calibrated stain vectors and visual QC for whole-slide histology, from OME-Zarr.
+  category: library
+  modality: [histology]
+  status: beta
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/pyHisto
+  docs: https://oxford-zeiss-centre-of-excellence.github.io/pyHisto/
+  public: true
+- name: Histology Collagen Quantification
+  summary: Collagen area quantification for picrosirius red / fast green (PSR-FG) stained slides.
+  category: tool
+  modality: [histology]
+  status: released
+  repo: https://github.com/bpi-oxford/Histology-Collagen-Quantification
+  public: true
+
+# ---- FLIM ----
+- name: FlavMetaFLIM
+  summary: GPU-accelerated FAD metabolic FLIM pipeline from PicoQuant PTU files to lifetime maps and statistics.
+  category: tool
+  modality: [flim]
+  status: released
+  repo: https://github.com/bpi-oxford/FlavMetaFLIM
+  licence: GPL-3.0
+  public: true
+- name: readPTU_FLIM
+  summary: Read PicoQuant PTU (TTTR) files and build FLIM images in Python.
+  category: library
+  modality: [flim]
+  status: released
+  repo: https://github.com/bpi-oxford/readPTU_FLIM
+  licence: MIT
+  public: false
+
+# ---- Super-resolution ----
+- name: SR-Metrics
+  summary: Performance metrics for super-resolution microscopy systems.
+  category: tool
+  modality: [sim]
+  status: released
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/SR-Metrics
+  licence: BSD-3-Clause
+  public: true
+
+# ---- Tracking and HPC ----
+- name: Ultrack-Cluster
+  summary: Run Ultrack cell tracking distributed over a Slurm cluster (9-12x speed-up on 16 tasks).
+  category: tool
+  modality: [tracking, hpc]
+  status: beta
+  repo: https://github.com/bpi-oxford/Ultrack-Cluster
+  licence: BSD-3-Clause
+  public: true
+- name: BMRC Jupyter Boilerplate
+  summary: Template for running JupyterLab on the BMRC cluster with VS Code integration.
+  category: template
+  modality: [hpc]
+  status: released
+  repo: https://github.com/bpi-oxford/BMRC-Jupyter-Boilerplate
+  public: false
+- name: bia_benchmarking
+  summary: GPU HPC benchmarks for bioimage analysis workloads (GH200 vs A100).
+  category: tool
+  modality: [hpc]
+  status: released
+  repo: https://github.com/jackyko1991/bia_benchmarking
+  public: false
+- name: lymphnode_analysis
+  summary: Lymph node image analysis workflows.
+  category: tool
+  modality: [llsm]
+  status: beta
+  repo: https://github.com/bpi-oxford/lymphnode_analysis
+  licence: MIT
+  public: false
+
+# ---- Legacy (still useful, not actively developed) ----
+- name: CUDA-SIM-Demo
+  summary: Demo code for GPU SIM reconstruction with pycudasirecon.
+  category: legacy
+  modality: [sim]
+  status: released
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/CUDA-SIM-Demo
+  public: false
+- name: Bioformats-C-Wrapper
+  summary: C++ wrapper for Bio-Formats.
+  category: legacy
+  modality: [data]
+  status: released
+  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/Bioformats-C-Wrapper
+  public: false
+- name: pyimagej-TrackMate
+  summary: Drive Fiji's TrackMate tracking from Python via pyimagej.
+  category: legacy
+  modality: [tracking]
+  status: released
+  repo: https://github.com/jackyko1991/pyimagej-TrackMate
+  public: false
+- name: Vessel-Centerline-Extraction
+  summary: Interactive vessel centreline extraction from surface meshes.
+  category: legacy
+  modality: [general]
+  status: released
+  repo: https://github.com/jackyko1991/Vessel-Centerline-Extraction
+  public: false
+
+# ---- In development (name + one line only) ----
+- name: Tanoa
+  summary: Convert vendor microscopy formats to OME-Zarr (NGFF) at scale.
+  category: tool
+  modality: [data]
+  status: in-development
+  public: true
+- name: BIA Hub
+  summary: Web portal to browse central storage, pick an algorithm and run GPU jobs in the background.
+  category: infrastructure
+  modality: [general, hpc]
+  status: in-development
+  public: true
+- name: Slurm-Bridge
+  summary: Submit and track Slurm jobs on remote clusters from desktop tools over SSH.
+  category: library
+  modality: [hpc]
+  status: in-development
+  public: true
+- name: CalQTrace
+  summary: Calcium-imaging cell tracking and response classification GUI.
+  category: tool
+  modality: [confocal, tracking]
+  status: in-development
+  public: false
+- name: DendroTrace
+  summary: GUI suite for 2D vasculature analysis.
+  category: tool
+  modality: [confocal]
+  status: in-development
+  public: false
+- name: FlowTrack
+  summary: Dense-registration cell tracking for lattice lightsheet data.
+  category: tool
+  modality: [llsm, tracking]
+  status: in-development
+  public: false
+- name: LLSM Auto-Labelling
+  summary: Self-supervised tissue region labelling for lattice lightsheet data.
+  category: tool
+  modality: [llsm]
+  status: in-development
+  public: false
+- name: Neutrophil Maturation Classifier
+  summary: 3D nuclear morphology classification of neutrophil maturation stages.
+  category: tool
+  modality: [llsm]
+  status: in-development
+  public: false
+- name: LF4D-Recon
+  summary: GPU reconstruction for light-field 4D microscopy.
+  category: tool
+  modality: [general]
+  status: in-development
+  public: false
+- name: Smart microscopy streaming
+  summary: Live on-the-fly deskewing and cell detection during lattice lightsheet acquisition.
+  category: infrastructure
+  modality: [llsm]
+  status: in-development
+  public: true

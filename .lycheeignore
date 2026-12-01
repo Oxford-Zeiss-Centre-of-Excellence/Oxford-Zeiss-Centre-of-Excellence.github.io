@@ -1,0 +1,11 @@
+# Sites that refuse automated requests (403/429) - checked by hand instead.
+^https://www\.kennedy\.ox\.ac\.uk
+^https://www\.medsci\.ox\.ac\.uk
+^https://doi\.org
+^https://www\.nature\.com
+^https://scholar\.google
+# Google Fonts preconnect hosts (not real pages)
+^https://fonts\.(googleapis|gstatic)\.com/?$
+^https://www\.chg\.ox\.ac\.uk
+# The site's own canonical URLs (checked locally through --root-dir instead)
+^https://oxford-zeiss-centre-of-excellence\.github\.io/

@@ -1,0 +1,8 @@
+site/
+.pixi/
+__pycache__/
+.pytest_cache/
+# Local-only sensitive term list for the content gate (never commit)
+.denylist.local
+# Private hardware staging overlay (bia-site-staging), demo only
+staging/
