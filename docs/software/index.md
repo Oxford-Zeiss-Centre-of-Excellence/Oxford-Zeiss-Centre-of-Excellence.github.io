@@ -1,7 +1,7 @@
 # Software
 
-Featured open-source tools from our teams, mostly in Python and packaged with
-[pixi](https://pixi.sh) for reproducible environments.
+Featured open-source tools from our teams, covering the path from raw microscope data to
+quantitative results, and shared openly so researchers can use, cite and build on them.
 
 ## Oxford-ZEISS Centre of Excellence
 
