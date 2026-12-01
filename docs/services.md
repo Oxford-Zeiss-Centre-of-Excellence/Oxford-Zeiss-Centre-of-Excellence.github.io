@@ -45,26 +45,8 @@ New users: please [contact us](contact.md) first for an induction and an account
 
 ## Analysis workstations
 
-Facility analysis workstations, booked in PPMS. Each has the vendor software for its microscope, plus
-GPU acceleration for deep-learning tools.
-
-### Microscope analysis PCs (Windows)
-
-| Workstation | Site | GPU | RAM | Software |
-|---|---|---|---|---|
-| ZEISS Lattice Lightsheet 7 analysis PC | IDRM | NVIDIA Quadro P6000, 24 GB | 512 GB | ZEN, arivis Pro |
-| ZEISS LSM 980 analysis PC | IDRM | NVIDIA RTX 4000, 8 GB | 512 GB | ZEN, arivis Pro |
-| ZEISS LSM 980 analysis PC | KIR | NVIDIA Quadro P4000, 8 GB | 192 GB | ZEN, arivis Pro |
-| Imaris workstation | KIR | NVIDIA RTX 4000 Ada, 20 GB | 256 GB | Imaris, WSL2 for Linux tools |
-
-### Linux and GPU systems
-
-| System | Site | GPU | RAM | Use |
-|---|---|---|---|---|
-| Linux workstation | KIR | 2 × NVIDIA RTX A4500, 20 GB each | 256 GB | Python and GPU pipelines; Windows VM with GPU passthrough for arivis |
-| Shared GPU analysis servers | KIR | | | Background jobs and web services such as smart-microscopy processing, on request |
-
-For jobs larger than a workstation, see [Compute & HPC](data-hpc.md).
+Facility analysis workstations with GPU acceleration and the vendor software for each microscope:
+see [Analysis workstations](workstations.md) for the full list.
 
 ## What we offer
 
