@@ -7,7 +7,8 @@ compute, without copying data around unnecessarily. For where the data live, see
 
 ## HPC service
 
-Our HPC service is backed by two clusters, with support from the Kennedy Institute research computing team:
+Our HPC service runs on BMRC and Isambard-AI, and we also support users on the CCB cluster, with help from
+the Kennedy Institute research computing team:
 
 <div class="grid cards" markdown>
 
@@ -21,6 +22,17 @@ Our HPC service is backed by two clusters, with support from the Kennedy Institu
     close to institutional storage. Our default for batch analysis.
 
     [:material-open-in-new: BMRC website](https://www.medsci.ox.ac.uk/for-staff/resources/bmrc){ target=_blank rel=noopener }
+
+-   ![MRC Weatherall Institute of Molecular Medicine](assets/img/infra/wimm-logo.png){ .bia-card-img loading=lazy }
+
+    :material-server: **CCB**
+
+    ---
+
+    The MRC Weatherall Institute of Molecular Medicine Centre for Computational Biology cluster. We
+    support users who run their imaging analyses on CCB.
+
+    [:material-open-in-new: CCB HPC website](https://www.imm.ox.ac.uk/facilities/ccb-high-performance-computing){ target=_blank rel=noopener }
 
 -   ![Bristol Centre for Supercomputing (BriCS), home of Isambard-AI](assets/img/infra/brics-logo.png){ .bia-card-img loading=lazy }
 
@@ -56,6 +68,7 @@ Our HPC service is backed by two clusters, with support from the Kennedy Institu
 | Analysis workstations | Heavy GUI work (ZEN, arivis, Imaris), GPU deep learning, overnight runs |
 | On-premise and edge servers | Shared GPU services, smart-microscopy processing near the instrument |
 | [BMRC](https://www.medsci.ox.ac.uk/for-staff/resources/bmrc) cluster | Large batch jobs on CPU and GPU nodes (A100, GH200) with Slurm |
+| [CCB](https://www.imm.ox.ac.uk/facilities/ccb-high-performance-computing) cluster | Batch jobs for users based at the MRC WIMM |
 | [Isambard-AI](https://www.bristol.ac.uk/supercomputing/isambard-ai/) | Very large GPU workloads on NVIDIA GH200 |
 
 We help you choose the tier, package the workflow (containers, pixi environments) and run it.
