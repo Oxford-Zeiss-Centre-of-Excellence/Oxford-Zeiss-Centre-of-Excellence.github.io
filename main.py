@@ -73,7 +73,7 @@ def define_env(env):
         if team:
             items = [i for i in items if i["team"] == team]
         if not items:
-            return "_Being confirmed._"
+            return "_Coming soon._"
         cards = []
         for p in items:
             name = f"[{p['name']}]({p['profile']})" if p.get("profile") else p["name"]
