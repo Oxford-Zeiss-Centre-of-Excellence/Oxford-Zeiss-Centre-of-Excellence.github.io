@@ -21,7 +21,7 @@ GPU acceleration for deep-learning tools.
 | System | Site | CPU | GPU | RAM | Use |
 |---|---|---|---|---|---|
 | Linux workstation | KIR | 16 cores | 2 × NVIDIA RTX A4500, 20 GB each | 256 GB | Python and GPU pipelines; Windows VM with GPU passthrough for arivis |
-| GPU analysis server | KIR | Intel Xeon W-2245, 8 cores / 16 threads | NVIDIA Quadro RTX 4000, 8 GB | 128 GB | Ubuntu 24.04, 3.2 TB local storage; background jobs and web services such as smart-microscopy processing, on request |
+| GPU analysis server | KIR | Intel Xeon W-2245, 8 cores / 16 threads | NVIDIA Quadro RTX 4000, 8 GB | 128 GB | Ubuntu 24.04, 3.2 TB local storage; background jobs and web services such as smart-microscopy processing |
 
 Book through [PPMS](https://ppms.eu/kennedy-ox/login/?pf=2). New users, please [contact us](contact.md) first for an
 induction. For jobs larger than a workstation, see [Compute & HPC](data-hpc.md).
