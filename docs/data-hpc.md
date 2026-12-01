@@ -33,6 +33,8 @@ Our HPC service is backed by two clusters:
 
 ## Compute tiers
 
+![From edge to cloud: edge AI unit at the microscope, workstations and on-premise servers, and HPC clusters](assets/img/poster/compute-tiers.png){ .bia-figure }
+
 | Tier | Typical use |
 |---|---|
 | Personal computer | Viewing, small analyses, notebooks |
@@ -45,7 +47,22 @@ We help you choose the tier, package the workflow (containers, pixi environments
 For cluster how-tos, see the Kennedy Institute's
 [research computing hub](https://kir-rescomp.github.io/kir-researchcomp-hub/).
 
+## GPU hardware
+
+| | A100 | GH200 | GH200 |
+|---|---|---|---|
+| Hosting | Oxford BMRC | Oxford BMRC | BriCS Isambard-AI |
+| GPUs | 40 (16 + 24) | 40 | 5,448 |
+| GPU memory | 40 / 80 GB | 144 GB | 96 GB |
+| CPU | x86_64 | Arm Grace | Arm Grace |
+| Bandwidth | about 64 GB/s | 900 GB/s | 900 GB/s |
+
+One workflow runs on a workstation and scales across cluster nodes unchanged: each step pins its own
+environment or container, so tasks run across x86 and ARM64 nodes in a single workflow.
+
 ## Benchmarks
+
+![CytoTactix HPC scaling with SLURM jobs, and GH200 speed-up over A100 for Cellpose-SAM, StarDist, Noise2Void and PlantSeg 3D](assets/img/poster/compute-bench.png){ .bia-figure }
 
 Our GPU benchmarking of bioimage workloads on A100 and GH200 is open:
 [bia_benchmarking](https://github.com/jackyko1991/bia_benchmarking). Distributed tracking with

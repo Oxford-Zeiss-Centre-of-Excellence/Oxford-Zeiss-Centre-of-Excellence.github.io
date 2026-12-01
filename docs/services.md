@@ -3,6 +3,13 @@
 We work with researchers at every stage, from planning an imaging experiment to publishing
 the analysis. Our focus is **user enablement**: workflows you can understand, re-run and cite.
 
+## Our approach
+
+![Three pillars, FAIR data, HPC compute and algorithm development, meeting in the bioimage analysis service; from sample to analysis to knowledge](assets/img/poster/pillars.png){ .bia-figure }
+
+We provide bioimage analysis as a service built on three pillars, **data**, **compute** and
+**algorithms**, delivered end to end through AI-native workflows.
+
 ## How a project runs
 
 ```mermaid
@@ -35,6 +42,29 @@ Microscopes and analysis workstations are booked through the facility's PPMS sys
 [log in to PPMS](https://ppms.eu/kennedy-ox/login/?pf=2){ .md-button }
 
 New users: please [contact us](contact.md) first for an induction and an account.
+
+## Analysis workstations
+
+Facility analysis workstations, booked in PPMS. Each has the vendor software for its microscope, plus
+GPU acceleration for deep-learning tools.
+
+### Microscope analysis PCs (Windows)
+
+| Workstation | Site | GPU | RAM | Software |
+|---|---|---|---|---|
+| ZEISS Lattice Lightsheet 7 analysis PC | IDRM | NVIDIA Quadro P6000, 24 GB | 512 GB | ZEN, arivis Pro |
+| ZEISS LSM 980 analysis PC | IDRM | NVIDIA RTX 4000, 8 GB | 512 GB | ZEN, arivis Pro |
+| ZEISS LSM 980 analysis PC | KIR | NVIDIA Quadro P4000, 8 GB | 192 GB | ZEN, arivis Pro |
+| Imaris workstation | KIR | NVIDIA RTX 4000 Ada, 20 GB | 256 GB | Imaris, WSL2 for Linux tools |
+
+### Linux and GPU systems
+
+| System | Site | GPU | RAM | Use |
+|---|---|---|---|---|
+| Linux workstation | KIR | 2 × NVIDIA RTX A4500, 20 GB each | 256 GB | Python and GPU pipelines; Windows VM with GPU passthrough for arivis |
+| Shared GPU analysis servers | KIR | | | Background jobs and web services such as smart-microscopy processing, on request |
+
+For jobs larger than a workstation, see [Compute & HPC](data-hpc.md).
 
 ## What we offer
 

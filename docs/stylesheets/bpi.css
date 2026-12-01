@@ -181,3 +181,9 @@ a.bia-card:hover { box-shadow: 0 8px 24px rgba(16,42,67,0.12); transform: transl
 .bia-dialog__close { float: right; font-size: 1.6rem; line-height: 1; background: none; border: none; cursor: pointer; color: var(--bpi-slate); }
 .bia-dialog__close:hover { color: var(--bpi-blue); }
 .md-typeset .bia-dialog__title { font-family: var(--bpi-heading-font); font-size: 1.05rem; font-weight: 700; margin: .2rem 0 .8rem; }
+
+/* Figures reused from the GloBIAS 2026 poster */
+.md-typeset img.bia-figure { display: block; width: 100%; max-width: 46rem; margin: .6rem auto 1rem; border-radius: 6px; }
+.bia-dialog--image { max-width: min(92vw, 70rem); width: auto; padding: .6rem; background: #fff; }
+.bia-dialog--image img { display: block; max-width: 100%; max-height: 88vh; width: auto; height: auto; margin: 0 auto; }
+.bia-dialog--image .bia-dialog__close { position: absolute; top: .3rem; right: .6rem; float: none; z-index: 1; }

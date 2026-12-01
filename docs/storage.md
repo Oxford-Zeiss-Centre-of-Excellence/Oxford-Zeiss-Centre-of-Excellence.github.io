@@ -32,7 +32,7 @@ what goes into each analysis.
 
     [:material-information-outline: How to get RFS storage](#rfs){ data-dialog="rfs-dialog" }
 
--   ![Multiscale OME-Zarr pyramid](assets/img/infra/omezarr.svg){ .bia-card-img loading=lazy }
+-   ![From the microscope through vendor formats to OME-Zarr v3 and cloud storage](assets/img/poster/data-pipeline.png){ .bia-card-img loading=lazy }
 
     :material-cube-scan: **Open formats**
 
@@ -65,6 +65,21 @@ what goes into each analysis.
     and access control, and help you find secure, University-approved solutions before any data are shared.
 
 </div>
+
+## Why OME-Zarr: reading speed
+
+Converted data open faster, especially for previews, because tools read only the chunks they need.
+
+| Dataset | Reader | Read | Vendor format | OME-Zarr | Speed-up |
+|---|---|---|---|---|---|
+| 48.2 GiB CZI, 2D slide scan | pylibCZIrw | Preview | 90.6 ms | 36.3 ms | 2.5 times |
+| | | Full resolution | 44.0 s | 38.0 s | 1.2 times |
+| 28.1 GiB TIFF, 3D lightsheet | tifffile | Preview | 441 ms | 250 ms | 1.8 times |
+| | | Full resolution | 65.0 s | 62.9 s | 1.0 times |
+
+<small>Preview: about 2048 px wide (2D), every Z at 1/8 XY (3D). TIFF full resolution read from cold disk.</small>
+
+![Zarr v3 sharded layout: image pyramid, label masks, per-cell tables and annotations, with single chunks read on demand; findable, accessible, interoperable, reusable](assets/img/poster/zarr-sharded.png){ .bia-figure }
 
 <dialog id="rfs-dialog" class="bia-dialog" aria-labelledby="rfs-dialog-title">
 <div markdown>

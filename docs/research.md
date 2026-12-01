@@ -16,6 +16,8 @@ The BPI Lab studies the interplay of biophysics and immunology in health and dis
 
 ## Bioimage analysis research
 
+![From instrument provider to AI-native scientific hub: intelligent acquisition, distributed storage, pyramidal lazy reads, hardware acceleration, agentic analysis, results](assets/img/poster/hub-flow.png){ .bia-figure }
+
 <div class="grid cards" markdown>
 
 -   ![Dense cell tracks in a live lymph node time-lapse](assets/img/research/cell-tracking.jpg){ .bia-card-img loading=lazy }
