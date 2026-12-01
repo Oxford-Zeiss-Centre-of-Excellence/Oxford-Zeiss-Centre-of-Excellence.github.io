@@ -7,7 +7,7 @@ compute, without copying data around unnecessarily. For where the data live, see
 
 ## HPC service
 
-Our HPC service is backed by two clusters:
+Our HPC service is backed by two clusters, with support from the Kennedy Institute research computing team:
 
 <div class="grid cards" markdown>
 
@@ -33,6 +33,17 @@ Our HPC service is backed by two clusters:
 
     [:material-open-in-new: Isambard-AI website](https://www.bristol.ac.uk/supercomputing/isambard-ai/){ target=_blank rel=noopener }
 
+-   ![Kennedy Institute of Rheumatology](assets/logos/kennedy-logo.png){ .bia-card-img loading=lazy }
+
+    :material-book-open-page-variant: **KIR Research Computing Hub**
+
+    ---
+
+    The Kennedy Institute's research computing team: how-to guides for BMRC, training courses and
+    HPC support documentation.
+
+    [:material-open-in-new: HPC support documentation](https://kir-rescomp.github.io/kir-researchcomp-hub/#hpc-support-documentation){ target=_blank rel=noopener }
+
 </div>
 
 ## Compute tiers
@@ -49,7 +60,7 @@ Our HPC service is backed by two clusters:
 
 We help you choose the tier, package the workflow (containers, pixi environments) and run it.
 For cluster how-tos, see the Kennedy Institute's
-[research computing hub](https://kir-rescomp.github.io/kir-researchcomp-hub/).
+[research computing hub](https://kir-rescomp.github.io/kir-researchcomp-hub/#hpc-support-documentation).
 
 ## GPU hardware
 
