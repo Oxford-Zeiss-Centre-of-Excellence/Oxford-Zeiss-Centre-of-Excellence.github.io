@@ -12,6 +12,10 @@ GPU acceleration for deep-learning tools.
 | ZEISS LSM 980 analysis PC | KIR | NVIDIA Quadro P4000, 8 GB | 192 GB | ZEN, arivis Pro |
 | Imaris workstation | KIR | NVIDIA RTX 4000 Ada, 20 GB | 256 GB | Imaris, WSL2 for Linux tools |
 
+!!! info "Imaris on the analysis PCs"
+    An Imaris Satellite licence is available on these workstations on request. Please
+    [contact us](contact.md) before your session so it can be set up.
+
 ## Linux and GPU systems
 
 | System | Site | GPU | RAM | Use |
