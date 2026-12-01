@@ -20,7 +20,7 @@ GPU acceleration for deep-learning tools.
 
 | System | Site | CPU | GPU | RAM | Use |
 |---|---|---|---|---|---|
-| Linux workstation | KIR | AMD Ryzen Threadripper PRO 5955WX, 16 cores / 32 threads | 2 × NVIDIA RTX A4500, 20 GB each | 256 GB | Ubuntu 24.04; Python and GPU pipelines; Windows VM with GPU passthrough for arivis |
+| Linux workstation | KIR | AMD Ryzen Threadripper PRO 5955WX, 16 cores / 32 threads | 2 × NVIDIA RTX A4500, 20 GB each | 256 GB | Ubuntu 24.04; dual NVIDIA GPU pipelines |
 | GPU analysis server | KIR | Intel Xeon W-2245, 8 cores / 16 threads | NVIDIA Quadro RTX 4000, 8 GB | 128 GB | Ubuntu 24.04; background jobs and web services such as smart-microscopy processing |
 
 Book through [PPMS](https://ppms.eu/kennedy-ox/login/?pf=2). New users, please [contact us](contact.md) first for an
