@@ -41,9 +41,14 @@ ALLOWED_OX_HOSTS = {
     "bmrc.ox.ac.uk", "www.bmrc.ox.ac.uk",
     "imm.ox.ac.uk", "www.imm.ox.ac.uk",
     "chg.ox.ac.uk", "www.chg.ox.ac.uk",
+    "it.ox.ac.uk",                       # rfs-help@ role mailbox
 }
 # Addresses cleared for publication (role mailboxes / consenting people).
-ALLOWED_EMAILS: set[str] = set()
+ALLOWED_EMAILS: set[str] = {
+    "ka.ko@kennedy.ox.ac.uk",
+    "marco.fritzsche@kennedy.ox.ac.uk",
+    "rfs-help@it.ox.ac.uk",          # IT Services role mailbox
+}
 
 RULES: list[tuple[str, re.Pattern[str]]] = [
     ("private-ip", re.compile(

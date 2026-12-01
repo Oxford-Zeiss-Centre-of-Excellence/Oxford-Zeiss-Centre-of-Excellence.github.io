@@ -1,9 +1,15 @@
 # Software
 
-Featured open-source tools from our team, mostly in Python and packaged with
+Featured open-source tools from our teams, mostly in Python and packaged with
 [pixi](https://pixi.sh) for reproducible environments.
 
-{{ software_cards(exclude_status="in-development") }}
+## Oxford-ZEISS Centre of Excellence
+
+{{ software_cards(exclude_status="in-development", org="ozcoe") }}
+
+## Biophysical Immunology Lab
+
+{{ software_cards(exclude_status="in-development", org="bpi") }}
 
 More tools, templates and earlier projects are on GitHub:
 [Oxford-ZEISS CoE](https://github.com/Oxford-Zeiss-Centre-of-Excellence) /

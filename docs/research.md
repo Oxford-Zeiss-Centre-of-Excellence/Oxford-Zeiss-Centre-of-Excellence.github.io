@@ -18,41 +18,53 @@ The BPI Lab studies the interplay of biophysics and immunology in health and dis
 
 <div class="grid cards" markdown>
 
--   :material-chart-scatter-plot: **Big-data cell tracking**
+-   ![Dense cell tracks in a live lymph node time-lapse](assets/img/research/cell-tracking.jpg){ .bia-card-img loading=lazy }
+
+    :material-chart-scatter-plot: **Big-data cell tracking**
 
     ---
 
     Tracking 10<sup>4</sup> to 10<sup>5</sup> cells per frame over thousands of frames, and
     distributing tracking over GPU clusters to make rare events statistically measurable.
 
--   :material-microscope: **Smart microscopy**
+-   ![Live deskewing and Cellpose detection during lattice lightsheet acquisition](assets/img/research/smart-microscopy.jpg){ .bia-card-img loading=lazy }
+
+    :material-microscope: **Smart microscopy**
 
     ---
 
     Processing during acquisition (on-the-fly deskewing and detection) so experiments can react
     to what the microscope sees.
 
--   :material-database-cog: **FAIR, scalable data**
+-   ![Multiscale OME-Zarr pyramid of a whole slide](assets/img/research/fair-data.svg){ .bia-card-img loading=lazy }
+
+    :material-database-cog: **FAIR, scalable data**
 
     ---
 
     Chunked, cloud-ready OME-Zarr, catalogued storage and versioned datasets that make
     multi-terabyte analyses reproducible.
 
--   :material-brain: **AI-native analysis**
+-   ![Self-supervised VoxelMorph registration: 2D U-Net with a multi-resolution flow head and uncertainty-weighted merge](assets/img/research/ai-voxelmorph.png){ .bia-card-img loading=lazy }
+
+    :material-brain: **AI-native analysis**
 
     ---
 
     Deep-learning segmentation and classification, foundation models and agentic interfaces
     that let non-programmers launch HPC-scale analyses.
 
--   :material-layers-triple: **Multimodal tissue analysis**
+-   ![Stain calibration regions on a whole-slide image](assets/img/research/tissue-analysis.jpg){ .bia-card-img loading=lazy }
+
+    :material-layers-triple: **Multimodal tissue analysis**
 
     ---
 
     Whole-slide histology, stain calibration and spatial analysis of tissue organisation.
 
--   :material-timer-sand: **Quantitative functional imaging**
+-   ![Fluorescence lifetime image of mouse tissue](assets/img/research/flim.jpg){ .bia-card-img loading=lazy }
+
+    :material-timer-sand: **Quantitative functional imaging**
 
     ---
 

@@ -1,8 +1,9 @@
-# Data & HPC
+# Compute & HPC
 
 Modern microscopes produce data faster than desktop tools can handle: a lattice lightsheet can
 write hundreds of MB per second for days. We provide a path from the microscope to the right
-compute, without copying data around unnecessarily.
+compute, without copying data around unnecessarily. For where the data live, see
+[Storage & data](storage.md).
 
 ## HPC service
 
@@ -10,14 +11,18 @@ Our HPC service is backed by two clusters:
 
 <div class="grid cards" markdown>
 
--   :material-server-network: **BMRC**
+-   ![BMRC, Biomedical Research Computing](assets/img/infra/bmrc-logo.png){ .bia-card-img loading=lazy }
+
+    :material-server-network: **BMRC**
 
     ---
 
     University of Oxford Biomedical Research Computing: CPU and GPU nodes (A100, GH200) with Slurm,
     close to institutional storage. Our default for batch analysis.
 
--   :material-chip: **Isambard-AI**
+-   ![Bristol Centre for Supercomputing (BriCS), home of Isambard-AI](assets/img/infra/brics-logo.png){ .bia-card-img loading=lazy }
+
+    :material-chip: **Isambard-AI**
 
     ---
 
@@ -39,14 +44,6 @@ Our HPC service is backed by two clusters:
 We help you choose the tier, package the workflow (containers, pixi environments) and run it.
 For cluster how-tos, see the Kennedy Institute's
 [research computing hub](https://kir-rescomp.github.io/kir-researchcomp-hub/).
-
-## Data
-
-- **Open formats**: conversion of vendor formats to chunked [OME-Zarr](https://ngff.openmicroscopy.org/)
-  so tools read only the bytes they need, locally or from object storage.
-- **Catalogue and access**: OMERO as a catalogue over institutional storage.
-- **DataOps**: ingest, then immutable versioned batches, then metadata (manifests, checksums, pipeline
-  configuration), then archive, so an analysis can be re-run with the same result years later.
 
 ## Benchmarks
 

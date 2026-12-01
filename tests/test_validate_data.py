@@ -49,7 +49,7 @@ def test_bad_enum_rejected(tmp_path):
 def test_in_development_must_not_link(tmp_path):
     bad = GOOD_SOFTWARE.replace("status: released", "status: in-development")
     errors = vd.validate_dir(_data(tmp_path, "software.yml", bad))
-    assert any("no links" in e for e in errors)
+    assert any("no repo link" in e for e in errors)
 
 
 def test_duplicate_names_rejected(tmp_path):
@@ -77,3 +77,64 @@ def test_repo_data_files_valid(name):
     from pathlib import Path
     d = Path(__file__).resolve().parents[1] / "data"
     assert vd.validate_dir(d) == []
+
+
+def test_person_email_must_look_like_an_email(tmp_path):
+    person = """
+- name: A Person
+  role: Bioimage Analyst
+  team: core
+  email: not-an-email
+  consent: true
+  public: true
+"""
+    errors = vd.validate_dir(_data(tmp_path, "people.yml", person))
+    assert any("email" in e for e in errors)
+
+
+def test_person_email_optional_and_valid(tmp_path):
+    person = """
+- name: A Person
+  role: Bioimage Analyst
+  team: core
+  email: a.person@example.ac.uk
+  consent: true
+  public: true
+"""
+    assert vd.validate_dir(_data(tmp_path, "people.yml", person)) == []
+
+
+def test_software_image_must_exist(tmp_path):
+    bad = GOOD_SOFTWARE.replace("  public: true\n", "  image: assets/img/software/missing.png\n  public: true\n")
+    errors = vd.validate_dir(_data(tmp_path, "software.yml", bad), docs_dir=tmp_path / "docs")
+    assert any("image" in e and "not found" in e for e in errors)
+
+
+def test_software_image_found(tmp_path):
+    (tmp_path / "docs/assets/img/software").mkdir(parents=True)
+    (tmp_path / "docs/assets/img/software/wavu.svg").write_text("<svg/>")
+    good = GOOD_SOFTWARE.replace("  public: true\n", "  image: assets/img/software/wavu.svg\n  public: true\n")
+    assert vd.validate_dir(_data(tmp_path, "software.yml", good), docs_dir=tmp_path / "docs") == []
+
+
+def test_software_org_enum(tmp_path):
+    bad = GOOD_SOFTWARE.replace("  public: true\n", "  org: elsewhere\n  public: true\n")
+    assert vd.validate_dir(_data(tmp_path, "software.yml", bad))
+    ok = GOOD_SOFTWARE.replace("  public: true\n", "  org: bpi\n  public: true\n")
+    assert vd.validate_dir(_data(tmp_path, "software.yml", ok)) == []
+
+
+def test_in_development_may_link_public_docs_but_not_repo(tmp_path):
+    wip = """
+- name: Tool
+  summary: A tool.
+  category: tool
+  modality: [general]
+  status: in-development
+  docs: https://example.org/docs/
+  public: true
+"""
+    assert vd.validate_dir(_data(tmp_path, "software.yml", wip)) == []
+    with_repo = wip.replace("  public: true\n", "  repo: https://github.com/x/y\n  public: true\n")
+    errors = vd.validate_dir(_data(tmp_path, "software.yml", with_repo))
+    assert any("no repo link" in e for e in errors)

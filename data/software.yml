@@ -1,6 +1,6 @@
 # Software catalogue: one entry per tool. Validated by scripts/validate_data.py.
-# Only list repositories that are already PUBLIC. In-development entries are
-# name + one line only (no repo/docs links) until released or published.
+# Only list repositories that are already PUBLIC. In-development entries have
+# no repo link until released or published; a public docs link is fine.
 # status: released | beta | in-development
 # public: true = FEATURED on the site. Keep the list short (flagship tools only);
 # public: false = cleared but not featured (everything is still discoverable on GitHub).
@@ -14,6 +14,7 @@
   repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/Wavu
   docs: https://oxford-zeiss-centre-of-excellence.github.io/Wavu/
   licence: GPL-3.0
+  image: assets/img/software/wavu.svg
   public: true
 - name: Wavu Script Template
   summary: Starter repository for a Wavu script; open in VS Code, edit, run from Fiji.
@@ -46,6 +47,7 @@
   status: beta
   repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/pyHisto
   docs: https://oxford-zeiss-centre-of-excellence.github.io/pyHisto/
+  image: assets/img/software/pyhisto.jpg
   public: true
 - name: Histology Collagen Quantification
   summary: Collagen area quantification for picrosirius red / fast green (PSR-FG) stained slides.
@@ -53,6 +55,7 @@
   modality: [histology]
   status: released
   repo: https://github.com/bpi-oxford/Histology-Collagen-Quantification
+  image: assets/img/software/collagen.jpg
   public: true
 
 # ---- FLIM ----
@@ -63,6 +66,7 @@
   status: released
   repo: https://github.com/bpi-oxford/FlavMetaFLIM
   licence: GPL-3.0
+  image: assets/img/software/flavmetaflim.jpg
   public: true
 - name: readPTU_FLIM
   summary: Read PicoQuant PTU (TTTR) files and build FLIM images in Python.
@@ -73,6 +77,26 @@
   licence: MIT
   public: false
 
+# ---- BPI Lab forks with our changes (credit upstream in the summary) ----
+- name: Gpufit
+  summary: BPI-maintained fork of Gpufit (gpufit/Gpufit), GPU-accelerated Levenberg-Marquardt curve fitting in CUDA.
+  category: library
+  modality: [general]
+  status: released
+  repo: https://github.com/bpi-oxford/Gpufit
+  licence: MIT
+  image: assets/img/software/gpufit.jpg
+  public: true
+- name: readPTU_FLIM (BPI fork)
+  summary: BPI-maintained fork of readPTU_FLIM (S. Rohilla), reading PicoQuant PTU files and building FLIM images in Python.
+  category: library
+  modality: [flim]
+  status: released
+  repo: https://github.com/bpi-oxford/readPTU_FLIM
+  licence: MIT
+  image: assets/img/software/readptu-flim.jpg
+  public: true
+
 # ---- Super-resolution ----
 - name: SR-Metrics
   summary: Performance metrics for super-resolution microscopy systems.
@@ -81,6 +105,7 @@
   status: released
   repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/SR-Metrics
   licence: BSD-3-Clause
+  image: assets/img/software/sr-metrics.jpg
   public: true
 
 # ---- Tracking and HPC ----
@@ -91,6 +116,7 @@
   status: beta
   repo: https://github.com/bpi-oxford/Ultrack-Cluster
   licence: BSD-3-Clause
+  image: assets/img/software/ultrack-cluster.png
   public: true
 - name: BMRC Jupyter Boilerplate
   summary: Template for running JupyterLab on the BMRC cluster with VS Code integration.
@@ -146,36 +172,64 @@
   public: false
 
 # ---- In development (name + one line only) ----
+- name: CytoTactix
+  summary: Scalable cytotoxicity analysis from confocal and large-field lightsheet time-lapses, from tracking to cell contact networks.
+  category: tool
+  modality: [lightsheet, confocal, tracking]
+  status: in-development
+  docs: https://pycyto-docs.pages.dev/
+  image: assets/img/software/cytotactix.svg
+  org: bpi
+  public: true
+- name: vanua
+  summary: Shared core for our desktop analysis apps; each app is a short workflow plugin on a common GUI, viewer and batch runner.
+  category: library
+  modality: [general]
+  status: in-development
+  image: assets/img/software/vanua.jpg
+  public: true
+- name: TIRF-SIM control
+  summary: Control software for the BPI TIRF-SIM microscope (V-SIM design, HHMI Janelia), being rebuilt as a maintained VSIM 2.0 with FPGA timing, GPU SIM reconstruction and Python control.
+  category: tool
+  modality: [sim]
+  status: in-development
+  org: bpi
+  image: assets/img/software/tirf-sim.jpg
+  public: true
 - name: Tanoa
   summary: Convert vendor microscopy formats to OME-Zarr (NGFF) at scale.
   category: tool
   modality: [data]
   status: in-development
+  image: assets/img/software/tanoa.svg
   public: true
 - name: BIA Hub
   summary: Web portal to browse central storage, pick an algorithm and run GPU jobs in the background.
   category: infrastructure
   modality: [general, hpc]
   status: in-development
-  public: true
+  public: false
 - name: Slurm-Bridge
   summary: Submit and track Slurm jobs on remote clusters from desktop tools over SSH.
   category: library
   modality: [hpc]
   status: in-development
-  public: true
+  public: false
 - name: CalQTrace
   summary: Calcium-imaging cell tracking and response classification GUI.
   category: tool
   modality: [confocal, tracking]
   status: in-development
-  public: false
+  image: assets/img/software/calqtrace.jpg
+  org: bpi
+  public: true
 - name: DendroTrace
   summary: GUI suite for 2D vasculature analysis.
   category: tool
   modality: [confocal]
   status: in-development
-  public: false
+  image: assets/img/software/dendrotrace.jpg
+  public: true
 - name: FlowTrack
   summary: Dense-registration cell tracking for lattice lightsheet data.
   category: tool
@@ -205,4 +259,5 @@
   category: infrastructure
   modality: [llsm]
   status: in-development
+  image: assets/img/software/smart-microscopy.jpg
   public: true

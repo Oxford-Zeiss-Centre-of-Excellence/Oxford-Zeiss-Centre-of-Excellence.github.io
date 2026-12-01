@@ -59,6 +59,9 @@ extra:
 extra_css:
   - stylesheets/bpi.css
 
+extra_javascript:
+  - javascripts/dialogs.js
+
 plugins:
   - search
   - glightbox:
@@ -101,4 +104,5 @@ nav:
       - Featured: software/index.md
       - In development: software/in-development.md
   - Infrastructure:
-      - Data & HPC: data-hpc.md
+      - Compute & HPC: data-hpc.md
+      - Storage & data: storage.md

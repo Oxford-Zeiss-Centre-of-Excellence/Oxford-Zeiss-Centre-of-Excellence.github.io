@@ -13,7 +13,8 @@ sys.path.insert(0, str(ROOT))
 from schemas.models import SCHEMAS  # noqa: E402
 
 
-def validate_dir(data_dir: Path) -> list[str]:
+def validate_dir(data_dir: Path, docs_dir: Path | None = None) -> list[str]:
+    docs_dir = Path(docs_dir) if docs_dir else ROOT / "docs"
     errors: list[str] = []
     for f in sorted(Path(data_dir).glob("*.y*ml")):
         model = SCHEMAS.get(f.name)
@@ -33,6 +34,9 @@ def validate_dir(data_dir: Path) -> list[str]:
                     loc = ".".join(str(x) for x in err["loc"]) or "(entry)"
                     errors.append(f"{f.name}[{i}] {loc}: {err['msg']}")
                 continue
+            image = getattr(obj, "image", None)
+            if image and not (docs_dir / image).is_file():
+                errors.append(f"{f.name}[{i}] image: {image} not found under docs/")
             name = getattr(obj, "name", None)
             if name in seen:
                 errors.append(f"{f.name}[{i}]: duplicate name {name!r}")

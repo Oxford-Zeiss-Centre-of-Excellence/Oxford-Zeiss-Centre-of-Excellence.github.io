@@ -29,7 +29,7 @@ pixi run install-hooks   # once per clone: run validation + content gate before 
 
 Add an entry to `data/software.yml` (the schema explains each field), then `pixi run check`.
 Only list repositories that are already public. Tools that are not released yet use
-`status: in-development` and must have no `repo`/`docs` links.
+`status: in-development` and must have no `repo` link (a public `docs` link is fine).
 
 ## Publishing rules (read before committing)
 

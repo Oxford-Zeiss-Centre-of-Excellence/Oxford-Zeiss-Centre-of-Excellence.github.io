@@ -8,3 +8,5 @@
 ^https://fonts\.(googleapis|gstatic)\.com/?$
 # The site's own canonical URLs (checked locally through --root-dir instead)
 ^https://oxford-zeiss-centre-of-excellence\.github\.io/
+# University intranet (Oxford login required)
+^https://unioxfordnexus\.sharepoint\.com

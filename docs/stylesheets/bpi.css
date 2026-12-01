@@ -162,3 +162,22 @@ a.bia-card:hover { box-shadow: 0 8px 24px rgba(16,42,67,0.12); transform: transl
 .bia-footer__gh a { display: inline-flex; align-items: center; gap: 0.4em; }
 .bia-gh-icon svg { width: 1.1em; height: 1.1em; fill: currentColor; vertical-align: middle; }
 .bia-center { text-align: center; margin-top: 1.6rem; }
+
+/* Research page: image on top of each grid card */
+.md-typeset .grid.cards img.bia-card-img,
+.md-typeset .grid.cards img.bia-research-img {
+  display: block; width: calc(100% + 1.6rem); max-width: none; margin: -.8rem -.8rem .6rem;
+  aspect-ratio: 16 / 9; object-fit: cover; background: #0a0f1d; border-radius: .1rem .1rem 0 0;
+}
+.md-typeset .grid.cards img.bia-card-img[src$='.svg'], .md-typeset .grid.cards img.bia-card-img[src$='.png'],
+.md-typeset .grid.cards img.bia-research-img[src$='.svg'] { object-fit: contain; background: #fff; padding: .4rem; }
+.md-typeset .grid.cards img.bia-card-img[src*='-logo.png'] { padding: 1.4rem 2rem; }
+
+/* Pop-up detail windows (docs/javascripts/dialogs.js) */
+.bia-dialog { max-width: 42rem; width: calc(100% - 2rem); border: none; border-radius: 10px; padding: 1.2rem 1.6rem;
+  box-shadow: 0 1rem 3rem rgba(0, 33, 71, .35); color: var(--bpi-ink); }
+.bia-dialog::backdrop { background: rgba(0, 33, 71, .55); }
+.bia-dialog .md-button { margin-top: .4rem; }
+.bia-dialog__close { float: right; font-size: 1.6rem; line-height: 1; background: none; border: none; cursor: pointer; color: var(--bpi-slate); }
+.bia-dialog__close:hover { color: var(--bpi-blue); }
+.md-typeset .bia-dialog__title { font-family: var(--bpi-heading-font); font-size: 1.05rem; font-weight: 700; margin: .2rem 0 .8rem; }

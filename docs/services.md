@@ -7,17 +7,27 @@ the analysis. Our focus is **user enablement**: workflows you can understand, re
 
 ```mermaid
 flowchart LR
-  A[Your question<br>and data] --> B[Pipeline design]
-  B --> C[Finalise details<br>and validation]
-  C --> D[Batch computation<br>workstation / HPC]
-  D --> E[Results, code<br>and hand-over]
+  A[Your question] --> B[Co-design and<br>pilot imaging]
+  B --> C[Pipeline design]
+  C --> D[Finalise details<br>and validation]
+  D --> E[Batch computation<br>workstation / HPC]
+  E --> F[Results, code<br>and hand-over]
 ```
 
-1. **Request**: tell us the biological question, the microscope and the data volume.
-2. **Pipeline design**: we agree an analysis plan and test it on a representative subset.
-3. **Finalise**: parameters, quality control and outputs are agreed with you.
-4. **Batch computation**: the full dataset runs on the right tier, from a workstation to a GPU cluster.
-5. **Hand-over**: results, the versioned pipeline and documentation so the analysis can be repeated.
+!!! tip "Do talk to us before you image"
+    The most useful time to get in touch is before your first imaging session, not after a few hundred
+    images have been acquired. Small choices at the microscope (objective, sampling, labels, time interval,
+    file format) often decide what can be measured later, and they are far easier to settle at the start
+    than to work around afterwards.
+
+1. **Your question**: tell us about the biological question, the sample and roughly how much data you expect.
+2. **Co-design and pilot imaging**: our advanced microscopists and image analysts work out the imaging
+   method with you, and we analyse a first pilot batch together to check that the images can answer the question.
+3. **Pipeline design**: we agree an analysis plan and test it on a representative subset.
+4. **Finalise**: parameters, quality control and outputs are agreed with you.
+5. **Batch computation**: the full dataset runs on the right tier, from a workstation to a GPU cluster.
+6. **Hand-over**: you receive the results, the versioned pipeline and documentation, so the analysis can
+   be repeated.
 
 ## Booking
 
@@ -30,37 +40,49 @@ New users: please [contact us](contact.md) first for an induction and an account
 
 <div class="grid cards" markdown>
 
--   :material-chat-question: **Consultation**
+-   ![Microscope](assets/img/services/consultation.png){ .bia-card-img loading=lazy }
+
+    :material-chat-question: **Consultation**
 
     ---
 
     Experiment and acquisition planning with analysis in mind; choosing tools and data formats.
 
--   :material-pipe: **Pipeline development**
+-   ![Whole-slide analysis pipeline](assets/img/services/pipeline.jpg){ .bia-card-img loading=lazy }
+
+    :material-pipe: **Pipeline development**
 
     ---
 
     Bespoke segmentation, tracking and quantification workflows built around your question.
 
--   :material-server: **Batch and HPC computing**
+-   ![Tiled detection and tracking of thousands of nuclei](assets/img/services/hpc.jpg){ .bia-card-img loading=lazy }
+
+    :material-server: **Batch and HPC computing**
 
     ---
 
     Running large analyses on GPU workstations and clusters, without you managing environments.
 
--   :material-database: **Data management**
+-   ![Chunked OME-Zarr layout](assets/img/services/data.svg){ .bia-card-img loading=lazy }
+
+    :material-database: **Data management**
 
     ---
 
     Conversion to OME-Zarr, structured storage, metadata and versioned datasets.
 
--   :material-school: **Training**
+-   ![Opening a whole slide in Python](assets/img/services/training.jpg){ .bia-card-img loading=lazy }
+
+    :material-school: **Training**
 
     ---
 
     Hands-on help with our tools and with community software such as Fiji, napari and QuPath.
 
--   :material-application: **Software you can run yourself**
+-   ![Wavu runs scripts from Fiji, napari and VS Code](assets/img/services/software.svg){ .bia-card-img loading=lazy }
+
+    :material-application: **Software you can run yourself**
 
     ---
 
