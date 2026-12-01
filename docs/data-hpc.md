@@ -42,7 +42,7 @@ Our HPC service is backed by two clusters, with support from the Kennedy Institu
     The Kennedy Institute's research computing team: how-to guides for BMRC, training courses and
     HPC support documentation.
 
-    [:material-open-in-new: HPC support documentation](https://kir-rescomp.github.io/kir-researchcomp-hub/#hpc-support-documentation){ target=_blank rel=noopener }
+    [:material-open-in-new: HPC support documentation](https://kir-rescomp.github.io/kir-researchcomp-hub/#hpc-bmrc-support-documentation){ target=_blank rel=noopener }
 
 </div>
 
@@ -60,7 +60,7 @@ Our HPC service is backed by two clusters, with support from the Kennedy Institu
 
 We help you choose the tier, package the workflow (containers, pixi environments) and run it.
 For cluster how-tos, see the Kennedy Institute's
-[research computing hub](https://kir-rescomp.github.io/kir-researchcomp-hub/#hpc-support-documentation).
+[research computing hub](https://kir-rescomp.github.io/kir-researchcomp-hub/#hpc-bmrc-support-documentation).
 
 ## GPU hardware
 
