@@ -216,6 +216,7 @@
   category: tool
   modality: [confocal, tracking]
   status: in-development
+  docs: https://calqtrace.pages.dev/
   image: assets/img/software/calqtrace.jpg
   org: bpi
   public: true
