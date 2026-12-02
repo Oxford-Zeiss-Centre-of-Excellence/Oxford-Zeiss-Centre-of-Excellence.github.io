@@ -36,6 +36,7 @@ class Modality(str, Enum):
     histology = "histology"
     flim = "flim"
     sim = "sim"
+    lightfield = "lightfield"
     tracking = "tracking"
     hpc = "hpc"
     data = "data"

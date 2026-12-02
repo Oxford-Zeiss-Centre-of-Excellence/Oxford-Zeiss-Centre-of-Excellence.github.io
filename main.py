@@ -16,7 +16,7 @@ STATUS_LABEL = {"released": "Released", "beta": "Beta", "in-development": "In de
 MODALITY_LABEL = {
     "general": "General", "lightsheet": "Lightsheet", "llsm": "Lattice lightsheet",
     "confocal": "Confocal", "histology": "Histology / WSI", "flim": "FLIM",
-    "sim": "SIM / super-resolution", "tracking": "Tracking", "hpc": "HPC", "data": "Data / formats",
+    "sim": "SIM / super-resolution", "lightfield": "Light field", "tracking": "Tracking", "hpc": "HPC", "data": "Data / formats",
 }
 CATEGORY_ICON = {
     "tool": ":material-application-cog:", "library": ":material-package-variant:",
