@@ -97,17 +97,6 @@
   image: assets/img/software/readptu-flim.jpg
   public: true
 
-# ---- Super-resolution ----
-- name: SR-Metrics
-  summary: Performance metrics for super-resolution microscopy systems.
-  category: tool
-  modality: [sim]
-  status: released
-  repo: https://github.com/Oxford-Zeiss-Centre-of-Excellence/SR-Metrics
-  licence: BSD-3-Clause
-  image: assets/img/software/sr-metrics.jpg
-  public: true
-
 # ---- Tracking and HPC ----
 - name: Ultrack-Cluster
   summary: Run Ultrack cell tracking distributed over a Slurm cluster (9-12x speed-up on 16 tasks).
@@ -182,10 +171,11 @@
   org: bpi
   public: true
 - name: pySRX
-  summary: Super-resolution reconstruction in one tested library, from light field and lattice SIM forward models to neural-field (world model) fits and unified SR metrics.
+  summary: Super-resolution reconstruction in one tested library, from light field and lattice SIM forward models to neural-field (world model) fits and unified SR metrics (the former SR-Metrics tool now lives here). Closed source for now.
   category: library
   modality: [lightfield, sim]
   status: in-development
+  image: assets/img/software/sr-metrics.jpg
   public: true
 - name: vanua
   summary: Shared core for our desktop analysis apps; each app is a short workflow plugin on a common GUI, viewer and batch runner.
