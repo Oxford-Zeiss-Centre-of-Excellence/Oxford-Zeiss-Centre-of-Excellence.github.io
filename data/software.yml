@@ -177,9 +177,16 @@
   category: tool
   modality: [lightsheet, confocal, tracking]
   status: in-development
-  docs: https://pycyto-docs.pages.dev/
+  docs: https://cytotactix.pages.dev/
   image: assets/img/software/cytotactix.svg
   org: bpi
+  public: true
+- name: pySRX
+  summary: Super-resolution reconstruction in one tested library, from light field and lattice SIM forward models to neural-field (world model) fits and unified SR metrics.
+  category: library
+  modality: [lightfield, sim]
+  status: in-development
+  docs: https://pysrx.pages.dev/
   public: true
 - name: vanua
   summary: Shared core for our desktop analysis apps; each app is a short workflow plugin on a common GUI, viewer and batch runner.
