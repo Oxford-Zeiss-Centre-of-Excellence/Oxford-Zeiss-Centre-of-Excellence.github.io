@@ -186,7 +186,6 @@
   category: library
   modality: [lightfield, sim]
   status: in-development
-  docs: https://pysrx.pages.dev/
   public: true
 - name: vanua
   summary: Shared core for our desktop analysis apps; each app is a short workflow plugin on a common GUI, viewer and batch runner.
