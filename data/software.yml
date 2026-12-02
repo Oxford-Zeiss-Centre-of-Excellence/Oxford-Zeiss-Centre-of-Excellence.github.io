@@ -175,6 +175,7 @@
   category: library
   modality: [lightfield, sim]
   status: in-development
+  docs: https://pysrx.pages.dev/
   image: assets/img/software/sr-metrics.jpg
   public: true
 - name: vanua
