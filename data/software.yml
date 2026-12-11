@@ -200,6 +200,13 @@
   status: in-development
   image: assets/img/software/tanoa.svg
   public: true
+- name: pyTileKit
+  summary: Stitch microscope tile scans from OME-Zarr into one corrected image, with flatfield, registration, blended fusion and lattice lightsheet deskew, on a workstation or a cluster.
+  category: library
+  modality: [confocal, llsm, data, hpc]
+  status: in-development
+  image: assets/img/software/pytilekit.jpg
+  public: true
 - name: BIA Hub
   summary: Web portal to browse central storage, pick an algorithm and run GPU jobs in the background.
   category: infrastructure
