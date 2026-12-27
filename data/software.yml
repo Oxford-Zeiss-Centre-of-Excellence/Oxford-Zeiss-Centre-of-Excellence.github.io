@@ -114,13 +114,16 @@
   status: released
   repo: https://github.com/bpi-oxford/BMRC-Jupyter-Boilerplate
   public: false
-- name: bia_benchmarking
-  summary: GPU HPC benchmarks for bioimage analysis workloads (GH200 vs A100).
+- name: BIA Benchmark
+  summary: Speed, memory, energy and multi-GPU scaling of common bioimage analysis models on NVIDIA and AMD GPUs and a Google TPU, with an interactive page to choose a device for your data.
   category: tool
   modality: [hpc]
   status: released
   repo: https://github.com/jackyko1991/bia_benchmarking
-  public: false
+  docs: https://jackyko1991.github.io/bia_benchmarking/
+  image: assets/img/software/bia-benchmark.jpg
+  org: ozcoe
+  public: true
 - name: lymphnode_analysis
   summary: Lymph node image analysis workflows.
   category: tool

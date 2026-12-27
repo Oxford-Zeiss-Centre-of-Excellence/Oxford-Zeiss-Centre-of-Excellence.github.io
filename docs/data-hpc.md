@@ -92,6 +92,12 @@ environment or container, so tasks run across x86 and ARM64 nodes in a single wo
 
 ![CytoTactix HPC scaling with SLURM jobs, and GH200 speed-up over A100 for Cellpose-SAM, StarDist, Noise2Void and PlantSeg 3D](assets/img/poster/compute-bench.png){ .bia-figure }
 
-Our GPU benchmarking of bioimage workloads on A100 and GH200 is open:
-[bia_benchmarking](https://github.com/jackyko1991/bia_benchmarking). Distributed tracking with
+Our benchmark of bioimage models is open: [BIA Benchmark](https://github.com/jackyko1991/bia_benchmarking)
+compares speed, memory and energy on NVIDIA and AMD GPUs, from workstation cards to the A100, GH200 and
+MI355X, and a Google TPU. Splitting one dataset over up to 16 GPUs kept 92 to 96% of perfect scaling,
+not counting loading and queueing.
+
+[Which device should I use?](https://jackyko1991.github.io/bia_benchmarking/){ .md-button target=_blank rel=noopener }
+
+Distributed tracking with
 [Ultrack-Cluster](https://github.com/bpi-oxford/Ultrack-Cluster) reached a 9 to 12 times speed-up on 16 tasks.
